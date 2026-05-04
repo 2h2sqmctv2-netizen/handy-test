@@ -1,0 +1,88 @@
+/* iPhone-like Phone UI */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: 'Helvetica Neue', sans-serif;
+    overflow: hidden;
+}
+
+#phone {
+    width: 375px;
+    height: 667px;
+    background: #000;
+    border-radius: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    display: none;
+}
+
+#screen {
+    width: 100%;
+    height: calc(100% - 80px);
+    background: #f2f2f2;
+    border-radius: 40px 40px 0 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.screen.active {
+    display: block;
+}
+
+.status-bar {
+    height: 20px;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    font-size: 12px;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.app img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.app span {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+#home-button {
+    width: 50px;
+    height: 50px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}

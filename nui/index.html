@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM Phone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="phone">
+        <div id="screen">
+            <div id="home-screen" class="screen active">
+                <div class="status-bar">
+                    <span id="time">12:00</span>
+                    <span id="battery">100%</span>
+                </div>
+                <div class="app-grid">
+                    <div class="app" data-app="contacts">
+                        <img src="icons/contacts.png" alt="Contacts">
+                        <span>Contacts</span>
+                    </div>
+                    <div class="app" data-app="messages">
+                        <img src="icons/messages.png" alt="Messages">
+                        <span>Messages</span>
+                    </div>
+                    <div class="app" data-app="banking">
+                        <img src="icons/banking.png" alt="Banking">
+                        <span>Banking</span>
+                    </div>
+                    <div class="app" data-app="garage">
+                        <img src="icons/garage.png" alt="Garage">
+                        <span>Garage</span>
+                    </div>
+                    <div class="app" data-app="camera">
+                        <img src="icons/camera.png" alt="Camera">
+                        <span>Camera</span>
+                    </div>
+                    <div class="app" data-app="photos">
+                        <img src="icons/photos.png" alt="Photos">
+                        <span>Photos</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Other screens will be added here -->
+        </div>
+        <div id="home-button" onclick="closePhone()"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
